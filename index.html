@@ -1,0 +1,247 @@
+<html>
+        <head><title>Downloaded HTML</title></head>
+        <body>
+            <pre style="white-space: pre-wrap; word-wrap: break-word;"><!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Allesa 🌸</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: "Poppins",sans-serif;
+}
+
+body{
+overflow:hidden;
+background:linear-gradient(135deg,#ffd6e7,#fff5fa,#ffeef6);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.container{
+width:90%;
+max-width:700px;
+padding:35px;
+text-align:center;
+background:rgba(255,255,255,.18);
+backdrop-filter:blur(15px);
+border-radius:25px;
+box-shadow:0 10px 35px rgba(0,0,0,.2);
+color:#8a2857;
+z-index:2;
+}
+
+h1{
+font-size:38px;
+margin-bottom:15px;
+}
+
+p{
+line-height:1.8;
+font-size:18px;
+}
+
+button{
+margin-top:25px;
+padding:15px 35px;
+border:none;
+border-radius:50px;
+background:#ff6ea8;
+color:white;
+font-size:18px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+background:#ff4f94;
+}
+
+.hidden{
+display:none;
+}
+
+.envelope{
+font-size:90px;
+cursor:pointer;
+transition:.5s;
+}
+
+.envelope:hover{
+transform:scale(1.1) rotate(-5deg);
+}
+
+#letter{
+margin-top:20px;
+text-align:left;
+background:white;
+padding:20px;
+border-radius:18px;
+color:#555;
+animation:fade .8s;
+}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(20px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+.sakura{
+position:absolute;
+top:-50px;
+font-size:22px;
+animation:fall linear infinite;
+opacity:.8;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh) rotate(360deg);
+}
+}
+
+.cake{
+font-size:80px;
+animation:bounce 1s infinite;
+}
+
+@keyframes bounce{
+50%{
+transform:translateY(-15px);
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div id="page1">
+<h1>🌸 Happy Birthday 🌸</h1>
+<h2>Allesa Azzahra Ramadhani</h2>
+<br>
+<p>Semoga hari ini menjadi hari yang paling indah untukmu.</p>
+
+<button onclick="openEnvelope()">
+🌸 Buka Ucapan
+</button>
+</div>
+
+<div id="page2" class="hidden">
+
+<div class="envelope" onclick="openLetter()">
+💌
+</div>
+
+<p>Klik amplopnya yaa...</p>
+
+<div id="letter" class="hidden">
+
+<h2>🌸 Happy Birthday Alesa Azzahra Ramadhani 🌸</h2>
+
+<br>
+
+<p>
+Selamat ulang tahun, <b>Alesa Azzahra Ramadhani</b>! 🎉💖
+<br><br>
+
+Semoga panjang umur, selalu sehat, dan semua doa serta harapan terbaikmu bisa segera terwujud.
+<br><br>
+
+Alee, kalau dibilangin sama ibu jangan suka ngebantah yaa, kan sekarang udah gede. Hehe 
+<br><br>
+
+Semoga langgeng terus sama Ekii yaa. Semoga hubungan ale sama eki selalu bahagia.
+<br><br>
+
+Pokoknya semoga semua impian Ale tercapai, selalu dikelilingi orang-orang baik, dan makin bahagia setiap harinya.
+<br><br>
+
+<b>Happy Birthday sekali lagi yaa Alesha Azzahra Ramadhani! 🌸💖</b>
+</p>
+
+<center>
+
+<button onclick="showCake()">
+🎁 Klik Aku
+</button>
+
+</center>
+
+</div>
+
+</div>
+
+<div id="page3" class="hidden">
+
+<div class="cake">
+🎂
+</div>
+
+<h1>Selamat Ulang Tahun! 🌸</h1>
+
+<p>
+Doa Yang Terbaik Buat Ale Ale Rasa Sirsak
+<br>
+Tetap menjadi Ale yang ceria yaa 
+</p>
+
+</div>
+
+</div>
+
+<script>
+
+function openEnvelope(){
+document.getElementById("page1").classList.add("hidden");
+document.getElementById("page2").classList.remove("hidden");
+}
+
+function openLetter(){
+document.getElementById("letter").classList.remove("hidden");
+}
+
+function showCake(){
+document.getElementById("page2").classList.add("hidden");
+document.getElementById("page3").classList.remove("hidden");
+}
+
+function sakura(){
+
+const flower=document.createElement("div");
+
+flower.className="sakura";
+
+flower.innerHTML="🌸";
+
+flower.style.left=Math.random()*100+"vw";
+
+flower.style.animationDuration=(5+Math.random()*6)+"s";
+
+flower.style.fontSize=(15+Math.random()*18)+"px";
+
+document.body.appendChild(flower);
+
+setTimeout(()=>{
+flower.remove();
+},12000);
+
+}
+
+setInterval(sakura,250);
+
+</script>
+
+</body>
+</html></pre>
+        </body>
+    </html>
